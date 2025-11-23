@@ -12,7 +12,7 @@
 		}
 
 		> .filters-form {
-			
+
 			border-block-style: solid;
 			border-inline-style: none;
 			border-color: $color-pink;
@@ -234,3 +234,69 @@
 	opacity: 1;
 	transform: translateX(-50%) translateY(0);
 }
+
+#sort-selector {
+  position: relative;
+  width: 220px;
+  cursor: pointer;
+}
+
+#sort-selector option {
+  background: white;
+}
+
+.product-sort-bar {
+  position: relative;
+}
+
+#sort-selector:hover + .sort-options,
+.sort-options:hover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.sort-options {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 220px;
+  width: 220px;
+  background: #fff;
+  border: 1px solid $color-mouse-grey;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-5px);
+  transition: 0.15s ease;
+  z-index: 50;
+}
+
+.sort-options div {
+  padding: .5rem .75rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.sort-options div:hover {
+  background: $color-pink;
+  color: $color-white;
+}
+
+#sort-selector::-ms-expand {
+  display: none;
+}
+
+.sort-wrapper {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-left: auto !important;
+}
+
+.sort-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+}
+

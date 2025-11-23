@@ -151,18 +151,23 @@ if (indicator) {
 
   const suggestions = getRandomProducts();
 
-  suggestionsList.innerHTML = suggestions
-    .map(
-      p => `
+ suggestionsList.innerHTML = suggestions
+  .map(
+    p => `
       <li class="product-card" data-id="${p.id}">
-        <img src="${p.imageUrl}" class="product-image" alt="${p.name}">
+        <div class="product-image-wrapper">
+          ${p.salesStatus ? `<span class="sale-sticker">SALE</span>` : ""}
+          <img src="${p.imageUrl}" class="product-image" alt="${p.name}">
+        </div>
+
         <h4 class="product-name">${p.name}</h4>
         <p class="product-price">$${p.price}</p>
         <button class="button-medium add-to-cart">Add To Cart</button>
       </li>
     `
-    )
-    .join("");
+  )
+  .join("");
+
 
   suggestionsList.addEventListener("click", e => {
     const card = e.target.closest(".product-card");

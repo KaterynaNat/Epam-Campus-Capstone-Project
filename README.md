@@ -49,7 +49,7 @@ http://localhost:3000/
 - SCSS with variables, mixins, partials
 
 
-## Project Implementation checklist - 60/64 passed
+## Project Implementation checklist - 61/64 passed
 
 
 №	Requirement	Checked
@@ -99,7 +99,7 @@ Catalog Page
 37	Pagination: 12 products are shown per page, with prev/next buttons	                 1
 38	Pagination: pages are loaded asynchronously (no reload).	                         1
 39	Pagination: "Showing X–Y of Z results" is shown dynamically	                         1
-40	Top Best Sets shows random suitcase sets	                                         0 
+40	Top Best Sets shows random suitcase sets	                                         1 
 Product Details Page
 41	It loads dynamically from local JSON data.	                                         1
 42	Quantity selector (+/-) is shown: minimum value is 1.	                             1

@@ -258,9 +258,9 @@
 
 .sort-options {
   position: absolute;
-  top: calc(100% + 2px);
-  left: 220px;
-  width: 220px;
+    top: 100%;
+    left: 0;
+    width: 100%;
   background: #fff;
   border: 1px solid $color-mouse-grey;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
@@ -291,12 +291,5 @@
     flex-direction: column;
     position: relative;
     margin-left: auto !important;
-}
-
-.sort-options {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
 }
 

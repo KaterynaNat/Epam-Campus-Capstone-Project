@@ -238,6 +238,7 @@
     #cart button {
         width: 100%;
         max-width: 18rem;
+		        transform: scale(0.9);
     }
 
 	  #cart .cart-table {
@@ -276,9 +277,6 @@
         height: auto;
     }
 
-    #cart button {
-        transform: scale(0.9);
-    }
 }
 
 #cart .delete-item {

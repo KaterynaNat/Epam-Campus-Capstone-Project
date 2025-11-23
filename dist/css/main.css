@@ -1375,9 +1375,9 @@ body {
 
 .sort-options {
   position: absolute;
-  top: calc(100% + 2px);
-  left: 220px;
-  width: 220px;
+  top: 100%;
+  left: 0;
+  width: 100%;
   background: #fff;
   border: 1px solid #707070;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
@@ -1408,13 +1408,6 @@ body {
   flex-direction: column;
   position: relative;
   margin-left: auto !important;
-}
-
-.sort-options {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
 }
 
 #product {
@@ -2283,6 +2276,7 @@ body {
   #cart button {
     width: 100%;
     max-width: 18rem;
+    transform: scale(0.9);
   }
   #cart .cart-table {
     inline-size: 100% !important;
@@ -2314,9 +2308,6 @@ body {
   }
   #cart .cart-table tr {
     height: auto;
-  }
-  #cart button {
-    transform: scale(0.9);
   }
 }
 #cart .delete-item {

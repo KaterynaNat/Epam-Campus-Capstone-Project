@@ -1,0 +1,55 @@
+/* Box sizing rules */
+
+html {
+	box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+	margin: 0;
+	padding: 0;
+	box-sizing: inherit;
+}
+
+ul,
+ol,
+menu {
+	list-style: none;
+}
+
+img,
+picture {
+	max-inline-size: 100%;
+	block-size: auto;
+}
+
+input,
+button,
+textarea,
+select {
+	font: inherit;
+	max-inline-size: 100%;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+body,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section,
+picture,
+img {
+	display: block;
+}
+
+summary,
+button:where(:hover, :focus) {
+	cursor: pointer;
+}

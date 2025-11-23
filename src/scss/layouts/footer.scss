@@ -1,0 +1,182 @@
+@use '../abstracts/variables' as *;
+
+#footer-part {
+	inline-size: 100%;
+	padding-block-end: 2.625rem;
+
+	> .footer-top {
+		inline-size: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-evenly;
+		background-color: $color-dark-grey;
+		background-image: url('./assets/images/backgrounds/wavy-lines.svg');
+		background-position: center;
+		background-size: cover;
+		color: $color-white;
+		padding-inline: var(--padding-inline-large);
+		padding-block: 2.5rem;
+		margin-block-end: 7rem;
+
+		> h3 {
+			font-size: 1.1875rem;
+			font-weight: bold;
+		}
+
+		.benefits-list {
+			.benefit {
+				inline-size: 16rem;
+				display: flex;
+				flex-direction: row;
+				align-items: center;
+				column-gap: 1.375rem;
+
+				.benefit-icon {
+					inline-size: 3.75rem;
+					aspect-ratio: 1;
+				}
+
+				.benefit-text {
+					font-size: medium;
+				}
+			}
+		}
+	}
+
+	> .footer-bottom {
+		inline-size: 100%;
+		display: flex;
+		flex-direction: row;
+		padding-inline: var(--padding-inline-large);
+		margin-block-end: 6.25rem;
+
+		@media screen and (width <= 1280px) {
+			flex-direction: column;
+			align-items: center;
+			row-gap: 4rem;
+		}
+
+		.footer-left {
+			max-inline-size: 40rem;
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			row-gap: 3rem;
+
+			.about-us,
+			.interesting-links,
+			.achievements,
+			.shipping-info {
+				> h3 {
+					font-weight: bold;
+					margin-block-end: 1.625rem;
+				}
+			}
+
+			.about-us {
+				grid-row: 1 / 2;
+				grid-column: 1 / 2;
+			}
+
+			.interesting-links {
+				grid-row: 1 / 2;
+				grid-column: 2 / 3;
+			}
+
+			.achievements {
+				grid-row: 1 / 2;
+				grid-column: 3 / 4;
+			}
+
+			.shipping-info {
+				grid-row: 2 / 3;
+				grid-column: 1 / 4;
+			}
+
+			@media screen and (width <= 1280px) {
+				grid-template-columns: 1fr;
+
+				.about-us {
+					grid-column: 1 / 2;
+					grid-row: 1;
+				}
+
+				.interesting-links {
+					grid-column: 1 / 2;
+					grid-row: 2;
+				}
+
+				.achievements {
+					grid-column: 1 / 2;
+					grid-row: 3;
+				}
+
+				.shipping-info {
+					grid-column: 1 / 2;
+					grid-row: 4;
+				}
+			}
+		}
+
+		.footer-right {
+			max-inline-size: 23.3125rem;
+			margin-inline-start: auto;
+
+			@media screen and (width <= 1280px) {
+				margin-inline-start: 0;
+			}
+
+			> h3 {
+				font-weight: bold;
+				margin-block-end: 1.625rem;
+
+				&:hover {
+					cursor: pointer;
+				}
+			}
+
+			.footer-contact {
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				gap: 2rem;
+				margin-block-start: 3rem;
+
+				> li {
+					display: flex;
+					flex-direction: row;
+					align-items: center;
+					column-gap: 0.75rem;
+					text-wrap-mode: nowrap;
+					font-size: 0.9rem;
+
+					> img {
+						inline-size: 1.5rem;
+					}
+				}
+
+				.footer-phone {
+					grid-column: 1 / 2;
+				}
+
+				.footer-email {
+					grid-column: 2 / 3;
+				}
+
+				.footer-business-hours {
+					grid-column: 1 / 2;
+					grid-row: 2;
+				}
+
+				.footer-address {
+					grid-column: 2 / 3;
+					grid-row: 2;
+				}
+			}
+		}
+	}
+
+	> .copyright {
+		font-size: 0.875rem;
+		color: $color-grey;
+		text-align: center;
+	}
+}

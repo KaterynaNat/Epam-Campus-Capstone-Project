@@ -1,0 +1,33 @@
+// ABSTRACTS
+@use './abstracts/variables' as *;
+@use './abstracts/mixins' as *;
+
+// BASE
+@use './base/reset';
+@use './base/fonts';
+
+// COMPONENTS
+@use './components/buttons';
+@use './components/product-card';
+@use './components/customer-card';
+@use './components/login';
+@use "./components/register";
+// LAYOUTS
+
+@use './layouts/header';
+@use './layouts/footer';
+
+// PAGES
+@use './pages/home';
+@use './pages/catalog';
+@use './pages/product-details';
+@use './pages/about';
+@use './pages/contact';
+@use './pages/cart';
+
+
+body {
+	inline-size: 100%;
+	font-family: Montserrat, sans-serif;
+}
+

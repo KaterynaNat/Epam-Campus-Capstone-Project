@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product – Best Shop</title>
+
+    <link rel="stylesheet" href="/src/scss/main.scss" />
+</head>
+
+<body data-page="product">
+
+<header id="header-part"></header>
+
+<main>
+
+<section class="page" id="product">
+		<h2 class="visually-hidden">Product Details</h2>
+	<main>
+		<section class="product-images">
+			<img
+				class="product-image-big"
+				src=""
+				alt="yellow suitcase"
+			/>
+			<div class="product-previews">
+				<img
+					class="product-preview"
+					src="./assets/images/product/descr1.png"
+					alt="suitcase preview"
+				/>
+				<img
+					class="product-preview"
+					src="./src/assets/images/product/descr2.png"
+					alt="suitcase preview"
+				/>
+				<img
+					class="product-preview"
+					src="./src/assets/images/product/descr3.png"
+					alt="suitcase preview"
+				/>
+				<img
+					class="product-preview"
+					src="./src/assets/images/product/descr4.png"
+					alt="suitcase preview"
+				/>
+			</div>
+		</section>
+		<section class="product-info">
+			<h3 class="product-info-heading">XXX</h3>
+			<div class="rating-reviews-counter">
+				<span class="star-rating" aria-label="Rating: 4 out of 5 stars">★★★★☆</span>
+				<span class="reviews-counter">(1 Clients Review)</span>
+			</div>
+			<span class="product-price">$XXX</span>
+			<div class="product-description">
+				<p>
+					The new
+					<span class="name-in-description">XXX</span> is a bold reimagining of travel essentials,
+					designed to elevate every journey. Made with at least 30% recycled materials, its
+					lightweight yet impact-resistant shell combines eco- conscious innovation with rugged
+					durability.
+				</p>
+				<p>
+					The ergonomic handle and GlideMotion spinner wheels ensure effortless mobility while
+					making a statement in sleek design. Inside, the modular compartments and adjustable straps
+					keep your belongings secure and neatly organized, no matter the destination.
+				</p>
+			</div>
+			<fieldset class="suitcase-options">
+				<label for="size-select">Size</label>
+				<select name="size" id="size-select">
+					<option value="all" disabled selected>Choose option</option>
+					<option value="s">S</option>
+					<option value="m">M</option>
+					<option value="l">L</option>
+					<option value="xl">XL</option>
+				</select>
+
+				<label for="color-select">Color</label>
+				<select name="color" id="color-select">
+					<option value="all" disabled selected>Choose option</option>
+					<option value="red">Red</option>
+					<option value="blue">Blue</option>
+					<option value="green">Green</option>
+					<option value="black">Black</option>
+					<option value="grey">Grey</option>
+					<option value="yellow">Yellow</option>
+					<option value="pink">Pink</option>
+				</select>
+
+				<label for="category-select">Category</label>
+				<select name="category" id="category-select">
+					<option value="all" disabled selected>Choose option</option>
+					<option value="carry-ons">Carry-ons</option>
+					<option value="suitcases">Suitcases</option>
+					<option value="luggage-sets">Luggage sets</option>
+					<option value="kids-luggage">Kids' luggage</option>
+				</select>
+			</fieldset>
+
+			<section class="purchase-options" aria-label="purchase options">
+				<div class="quantity-picker">
+					<button type="button" data-action="dec">➖</button>
+					<output class="picked-quantity">1</output>
+					<button type="button" data-action="inc">➕</button>
+				</div>
+				<button class="button-full-width" type="button" data-action="add to cart">
+					Add To Cart
+				</button>
+			</section>
+
+			<div class="payment">
+				<h4 class="payment-heading">Payment:</h4>
+				<ul class="payment-methods">
+					<li><img src="./src/assets/images/icons/visa-pay-logo.svg" alt="visa logo" /></li>
+					<li>
+						<img
+							src="./src/assets/images/icons/american-express-logo.svg"
+							alt="american express logo"
+						/>
+					</li>
+					<li>
+						<img src="./src/assets/images/icons/master-card-logo.svg" alt="master card logo" />
+					</li>
+					<li><img src="./src/assets/images/icons/paypal-logo.svg" alt="paypal logo" /></li>
+				</ul>
+			</div>
+		</section>
+	</main>
+
+	<section class="product-tabs" aria-label="Product information">
+		<div class="tab-controls" role="tablist">
+			<label for="tab-details" role="tab" aria-controls="panel-details">
+				<input type="radio" name="tab" id="tab-details" />
+				DETAILS
+			</label>
+
+			<label for="tab-reviews" role="tab" aria-controls="panel-reviews">
+				<input type="radio" name="tab" id="tab-reviews" checked />
+				REVIEWS
+			</label>
+
+			<label for="tab-shipping" role="tab" aria-controls="panel-shipping">
+				<input type="radio" name="tab" id="tab-shipping" />
+				SHIPPING POLICY
+			</label>
+		</div>
+
+		<div class="tab-panels">
+			<div class="panel" id="panel-details" role="tabpanel" aria-labelledby="tab-details">
+				<h4 class="visually-hidden">Product Details</h4>
+				<p>
+					Vestibulum commodo sapien non elit porttitor, vitae volutpat nibh mollis. Nulla porta
+					risus id neque tempor, in efficitur justo imperdiet. Etiam a ex at ante tincidunt
+					imperdiet. Nunc congue ex vel nisl viverra, sit amet aliquet lectus ullamcorper. Praesent
+					luctus lacus non lorem elementum, eu tristique sapien suscipit. Sed bibendum, ipsum nec
+					viverra malesuada, erat nisi sodales purus, eget hendrerit dui ligula eu enim. Ut non est
+					nisi. Pellentesque tristique pretium dolor eu commodo. Proin iaculis nibh vitae lectus
+					mollis bibendum. Quisque varius eget urna sit amet luctus. Suspendisse potenti. Curabitur
+					ac placerat est, sit amet sodales risus. Pellentesque viverra dui auctor, ullamcorper
+					turpis pharetra, facilisis quam.
+				</p>
+				<p>
+					Proin iaculis nibh vitae lectus mollis bibendum. Quisque varius eget urna sit amet luctus.
+					Suspendisse potenti. Curabitur ac placerat est, sit amet sodales risus. Pellentesque
+					viverra dui auctor, ullamcorper turpis pharetra, facilisis quam. Proin iaculis nibh vitae
+					lectus mollis bibendum.
+				</p>
+				<p>
+					Quisque varius eget urna sit amet luctus. Suspendisse potenti. Curabitur ac placerat est,
+					sit amet sodales risus. Pellentesque viverra dui auctor, ullamcorper turpis pharetra,
+					facilisis quam.
+				</p>
+			</div>
+
+			<div class="panel" id="panel-reviews" role="tabpanel" aria-labelledby="tab-reviews">
+				<div class="product-reviews">
+					<h4 class="reviews-heading">
+						<span class="reviews-count">1</span> review for
+						<span class="product-name">XXX</span>
+					</h4>
+
+					<ul class="reviews-list">
+						<li class="review">
+							<img
+								class="customer-avatar"
+								src="./src/assets/images/people/ella.png"
+								alt="ella harper avatar"
+							/>
+							<article>
+								<header class="review-header">
+									<h5 class="customer-name">Ella Harper</h5>
+									<time class="review-date" datetime="2025-06-11">June 11, 2025</time>
+									<span class="star-rating" aria-label="Rating: 4 out of 5 stars">★★★★☆</span>
+								</header>
+								<q class="customer-quote">
+									Proin iaculis nibh vitae lectus mollis bibendum. Quisque varius eget urna sit amet
+									luctus. Suspendisse potenti curabitur ac placerat est, sit amet sodales risus.
+								</q>
+							</article>
+						</li>
+					</ul>
+				</div>
+
+				<div class="product-review-add">
+					<h4 class="add-review-heading">Add Review</h4>
+					<p class="about-privacy">
+						Your email address won’t be shared with anybody. Required fields have the symbol
+						<span class="asterisk-pink">*</span>
+					</p>
+					<div class="rate-selector">
+						<span class="rate-label">RATE PRODUCT</span>
+						<div class="star-row">
+							<span>★</span>
+							<span>★</span>
+							<span>★</span>
+							<span>★</span>
+							<span>★</span>
+						</div>
+					</div>
+					<form>
+						<textarea
+							name="review-text"
+							id="review-text"
+							placeholder="Your Review *"
+							rows="8"
+							minlength="5"
+							maxlength="999"
+							required
+						></textarea>
+
+						<fieldset class="name-email-inputs">
+							<input
+								type="text"
+								name="customer-name"
+								id="customer-name"
+								placeholder="Your Name *"
+								minlength="2"
+								maxlength="99"
+								required
+							/>
+							<input
+								type="email"
+								name="customer-email"
+								id="customer-email"
+								placeholder="Your Email *"
+								pattern="^[a-zA-Z0-9\._%\+\-]+@[a-zA-Z0-9\.\-]+\.[a-zA-Z]{2,6}$"
+								required
+							/>
+						</fieldset>
+
+						<label class="save-permission">
+							<input type="checkbox" name="save-permission" />
+							Save my name, email, and website in this browser for when I leave another comment.
+						</label>
+
+						<button class="button-medium" type="submit">SUBMIT</button>
+					</form>
+				</div>
+			</div>
+
+			<div class="panel" id="panel-shipping" role="tabpanel" aria-labelledby="tab-shipping">
+				<h4 class="visually-hidden">Shipping Policy</h4>
+				<p>
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod sunt tenetur blanditiis
+					dicta expedita numquam, dolores rem natus vitae laudantium aliquam ab consectetur odit
+					dolorem fugit minus quisquam facilis nam!
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="product-suggestions">
+		<h3 class="product-suggestions-header">You May Also Like</h3>
+		<ul class="responsive-list"></ul>
+	</section>
+</section>
+
+</main>
+
+<footer id="footer-part"></footer>
+
+<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

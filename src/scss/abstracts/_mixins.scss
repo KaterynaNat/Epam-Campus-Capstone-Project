@@ -1,0 +1,123 @@
+@use '../abstracts/variables' as *;
+
+/* == MIXINS == */
+
+@mixin modal-window {
+	inline-size: 100%;
+	block-size: 100dvh;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 100;
+}
+
+@mixin hover-scale($factor: 1.2) {
+	transition: transform 0.2s ease;
+
+	&:hover {
+		transform: scale3d($factor, $factor, $factor);
+	}
+}
+
+@mixin visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	white-space: nowrap;
+	border: 0;
+}
+
+@mixin bg-darkening {
+	background-color: rgb(0 0 0 / 50%);
+	background-blend-mode: darken;
+}
+
+@mixin truncate($max-width: 50rem) {
+	max-inline-size: $max-width;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+
+.is-hidden {
+	display: none !important;
+}
+
+.is-disabled {
+	pointer-events: none;
+	user-select: none;
+}
+
+.visually-hidden:not(:focus, :active) {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	border: 0;
+	padding: 0;
+	white-space: nowrap;
+	clip-path: inset(100%);
+	overflow: hidden;
+}
+
+/* layouts */
+
+.responsive-list {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: space-evenly;
+	gap: 2rem 1rem;
+}
+
+.two-line-header {
+	text-align: center;
+	margin-block-end: 3rem;
+
+	> .header-heading {
+		font-size: 2.5rem;
+		font-weight: 900;
+	}
+
+	> p {
+		color: $color-dark-grey;
+		font-size: 1.0625rem;
+	}
+}
+
+.star-rating {
+	display: flex;
+	flex-direction: row;
+	column-gap: 0.3rem;
+	color: $color-gold;
+	font-size: large;
+}
+
+.asterisk-pink {
+	color: $color-pink;
+}
+
+.underline-pink {
+	text-decoration-line: underline;
+	text-decoration-color: $color-pink;
+	text-decoration-thickness: 0.2rem;
+	text-underline-offset: 0.5rem;
+}
+
+.pink-message {
+	font-size: 2rem;
+	font-weight: bold;
+	color: $color-pink;
+
+	@media screen and (width <= 1024px) {
+		font-size: 1.5rem;
+	}
+
+	@media screen and (width <= 768px) {
+		font-size: 1rem;
+	}
+}
+

@@ -1,0 +1,60 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+#register-modal {
+	@include modal-window;
+
+	background-color: rgba($color-dark-grey, 0.8);
+
+	> .register-form {
+		background-color: $color-white;
+		inline-size: 30rem;
+		block-size: 28rem;
+		padding-inline: 4.375rem;
+		position: absolute;
+		top: 50%;
+		left: 50%;
+        transform: translate3d(-50%, -50%, 0);
+
+		display: flex;
+		flex-direction: column;
+		justify-content: space-evenly;
+
+		> label {
+			display: flex;
+			flex-direction: column;
+			row-gap: 0.3rem;
+			font-size: 0.875rem;
+			position: relative;
+
+			> input {
+				block-size: 2.5rem;
+				border-style: solid;
+				border-color: $color-pink;
+				padding-inline-start: 1rem;
+			}
+
+			> button {
+				position: absolute;
+				font-size: 1.5rem;
+				top: 1.5rem;
+				right: 0.5rem;
+			}
+		}
+
+		> .redirect-login {
+			text-align: center;
+			font-size: 0.8rem;
+			color: $color-grey;
+
+			> button {
+				background: none;
+				border: none;
+				color: $color-pink;
+				font-weight: bold;
+				cursor: pointer;
+				padding: 0;
+			}
+		}
+	}
+}

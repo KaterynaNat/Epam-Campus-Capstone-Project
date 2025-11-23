@@ -1,0 +1,72 @@
+@use '../abstracts/variables' as *;
+
+.product-card {
+	inline-size: 18.5rem;
+	background-color: $color-white;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding-bottom: 1.5rem;
+	position: relative;
+	gap: 1rem;
+	
+	
+
+	&:hover {
+		cursor: pointer;
+	}
+
+	.product-image {
+		inline-size: 100%;
+		height: 100%;
+		object-fit: cover;
+box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+
+
+				&::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: rgba(0, 0, 0, 0.12);
+			pointer-events: none;
+		}
+	}
+
+	.sale-sticker {
+		inline-size: fit-content;
+		padding: 0.4rem 0.7rem;
+		font-size: 0.75rem;
+		font-weight: bold;
+		background-color: $color-pink;
+		color: $color-white;
+		border-radius: 0.25rem;
+		position: absolute;
+		left: 1rem;
+		top: 1rem;
+		z-index: 2;
+	}
+
+
+	h4,
+.product-card-name {
+	font-size: 1.12rem;
+	font-weight: bold;
+	padding-inline: 1rem;
+	line-height: 1.4;
+	min-height: calc(1.4em * 2);
+	max-height: calc(1.4em * 2);
+
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+	.price,
+	.product-card-price {
+		color: $color-dark-grey;
+		font-weight: bold;
+		font-size: 1rem;
+	}
+
+}

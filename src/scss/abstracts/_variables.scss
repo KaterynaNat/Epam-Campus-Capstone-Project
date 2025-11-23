@@ -1,0 +1,29 @@
+// colors
+$color-pink: #b92770;
+$color-dark-grey: #504e4a;
+$color-grey: #727174;
+$color-mouse-grey: #707070;
+$color-light-grey: #e7e8e9;
+$color-black: #000;
+$color-white: #fff;
+$color-gold: gold;
+
+:root {
+	--padding-inline-large: 12.5rem;
+	--margin-inline-large: var(--padding-inline-large);
+
+	@media screen and (width <= 1440px) {
+		--padding-inline-large: 5rem;
+		--margin-inline-large: var(--padding-inline-large);
+	}
+}
+
+// paddings
+$padding-inline-large: 12.5rem;
+$margin-inline-large: $padding-inline-large;
+$top-best-sets-width: 21.1875rem;
+$gap-between-responsive-list-and-aside: 3rem;
+
+// shadows
+$shadow-soft: -0.5rem 0.5rem 1rem 0.5rem $color-grey;
+$shadow-sharp: -0.5rem 0.5rem 1rem 0.5rem $color-black;

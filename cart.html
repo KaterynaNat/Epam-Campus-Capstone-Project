@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Cart – Best Shop</title>
+	<link rel="stylesheet" href="/src/scss/main.scss">
+</head>
+
+<body data-page="cart">
+
+	<header id="header-part"></header>
+
+	<main>
+        <section class="page" id="cart">
+	<header class="cart-header">
+		<h2>My Cart</h2>
+	</header>
+
+	<div class="cart-message" aria-live="polite" role="status"></div>
+
+	<table class="cart-table">
+		<caption class="visually-hidden">
+			shopping cart
+		</caption>
+
+		<thead>
+			<tr>
+				<th scope="col">IMAGE</th>
+				<th scope="col">PRODUCT NAME</th>
+				<th scope="col">PRICE</th>
+				<th scope="col">QUANTITY</th>
+				<th scope="col">TOTAL</th>
+				<th scope="col">DELETE</th>
+			</tr>
+		</thead>
+
+		<tbody></tbody>
+	</table>
+
+	<div class="cart-control">
+		<nav class="cart-actions" aria-label="cart actions">
+			<button class="button-medium" type="button">CONTINUE SHOPPING</button>
+			<button class="button-medium" type="button" id="clear-cart">CLEAR SHOPPING CART</button>
+		</nav>
+
+		<section class="checkout-summary" aria-label="checkout summary">
+			<h3 class="visually-hidden">Order Summary</h3>
+
+			<ul class="summary-list">
+				<li class="summary-item" id="sub-total">
+					<span class="summary-label">Sub Total</span>
+					<span class="summary-value">$XXXX</span>
+				</li>
+
+				<li class="summary-item" id="discount">
+					<span class="summary-label">Discount</span>
+					<span class="summary-value">$XXX</span>
+				</li>
+
+				<li class="summary-item" id="shipping">
+					<span class="summary-label">Shipping</span>
+					<span class="summary-value">$XXX</span>
+				</li>
+
+				<li class="summary-item" id="total">
+					<span class="summary-label">Total</span>
+					<span class="summary-value">$XXXX</span>
+				</li>
+			</ul>
+			<button class="button-medium" type="button" id="checkout-btn">CHECKOUT</button>
+		</section>
+	</div>
+</section>
+
+	<footer id="footer-part"></footer>
+
+	<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

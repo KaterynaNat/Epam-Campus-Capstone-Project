@@ -1,0 +1,236 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+#about {
+	margin-block-end: 7.5rem;
+	display: flex;
+	flex-direction: column;
+	row-gap: 10rem;
+
+	> .about-header {
+		block-size: 34.625rem;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		row-gap: 1rem;
+		background-image: url('../../assets/images/backgrounds/about-us.jpg');
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+
+		@include bg-darkening;
+
+		> h2 {
+			color: $color-white;
+			font-size: 3.125rem;
+			font-weight: bold;
+		}
+
+		> p {
+			color: $color-white;
+			font-size: 1.0625rem;
+		}
+	}
+
+	> .features {
+		padding-inline: var(--padding-inline-large);
+
+
+		> .feature-card {
+			background-color: $color-white;
+			inline-size: 13.75rem;
+			block-size: 13rem;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: space-between;
+			text-align: center;
+
+			> .feature-icon {
+				inline-size: 3.875rem;
+				block-size: 3.875rem;
+				background-color: $color-pink;
+			}
+
+			> .feature-header {
+				font-size: 1.25rem;
+				font-weight: bold;
+			}
+
+			> p {
+				font-size: 1.0625rem;
+			}
+		}
+	}
+
+	> .weekly-arrivals {
+		padding-inline: var(--padding-inline-large);
+		display: flex;
+		flex-direction: row;
+		column-gap: 2rem;
+
+		@media screen and (width <= 1024px) {
+			flex-direction: column;
+			align-items: center;
+			gap: 2rem 0;
+		}
+
+		> .weekly-arrivals-left,
+		> .weekly-arrivals-right {
+			flex: 1;
+
+			@media screen and (width <= 1024px) {
+				flex: auto;
+			}
+		}
+
+		> .weekly-arrivals-left {
+			display: flex;
+			flex-direction: column;
+			row-gap: 2rem;
+
+			> .weekly-arrivals-heading {
+				font-size: 2.5rem;
+				font-weight: 900;
+			}
+
+			> p {
+				font-size: 1.0625rem;
+				color: $color-dark-grey;
+			}
+		}
+
+		> .weekly-arrivals-right {
+			@media screen and (width <= 1024px) {
+				background-color: bisque;
+				inline-size: 100%;
+				block-size: 20rem;
+			}
+
+			background-image: url('../../assets/images/backgrounds/arrivals.png');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+		}
+	}
+
+> .team {
+	padding-inline: var(--padding-inline-large);
+
+	> .team-heading {
+		text-align: center;
+		font-size: 2.5rem;
+		font-weight: 900;
+		margin-block-end: 3rem;
+	}
+
+	> .members-list {
+		> .member-card {
+			inline-size: 25.625rem;
+			block-size: 27.625rem;
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+			align-items: center;
+
+			> .member-name {
+				font-size: 1.375rem;
+				font-weight: bold;
+			}
+
+			> .member-job-title {
+				font-size: 1.0625rem;
+			}
+		}
+	}
+
+	@media screen and (width <= 768px) {
+
+		.members-list .member-card {
+			block-size: auto;
+			justify-content: flex-start;
+			row-gap: 0.5rem;
+			padding-block: 1rem;
+		}
+
+		.members-list .member-name {
+			margin-bottom: 0.25rem;
+		}
+
+		.members-list .member-job-title {
+			margin-top: 0.25rem;
+		}
+	}
+}
+	
+
+		> .offer-month {
+		background-image: url('../../assets/images/backgrounds/offer.png');
+		background-position: center;
+		background-repeat: no-repeat;
+box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+		@include bg-darkening;
+    height: 360px;
+		background-color: rgba(0, 0, 0, 0.5);
+		background-blend-mode: darken;
+		color: $color-white;
+		margin-inline: var(--margin-inline-large);
+		margin-block-end: 7.5rem;
+		display: flex;
+		flex-direction: row;
+
+
+		@media screen and (width <= 768px) {
+			align-items: center;
+			margin-inline: 0;
+			block-size: auto;
+		}
+
+		@media screen and (width <= 480px) {
+		flex-direction: column;
+		height: 360px;
+	}
+
+		> .offer-month-left-card,
+		> .offer-month-right-card {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			row-gap: 2rem;
+			padding-inline: 4rem;
+			padding-block: 4.625rem;
+
+			@media screen and (width <= 768px) {
+				padding-inline: 2rem;
+				padding-block: 2.5rem;
+				width: 100%;
+			}
+		}
+
+		> .offer-month-left-card {
+			align-items: center;
+
+			> p {
+				&:first-child {
+					font-size: calc(32vw / 3);
+					font-weight: 900;
+
+					@media screen and (width <= 768px) {
+						font-size: 20vw;
+					}
+				}
+
+				&:last-child {
+					font-size: 1vw;
+
+					@media screen and (width <= 768px) {
+						font-size: 2vw;
+					}
+				}
+			}
+		}
+	}
+
+}

@@ -1,0 +1,294 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+#homepage {
+
+
+	> .homepage-header {
+		background-color: $color-light-grey;
+		padding-inline: var(--padding-inline-large);
+		block-size: 53.8125rem;
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+
+		@media screen and (width <= 1024px) {
+			flex-direction: column;
+			block-size: auto;
+			padding-block: 4rem 6rem;
+		}
+
+		.homepage-header-left {
+			display: flex;
+			flex-direction: column;
+			row-gap: 2rem;
+
+			> h3 {
+				font-size: 3.125rem;
+				font-weight: 900;
+			}
+
+			> p {
+				font-size: 1.0625rem;
+			}
+		}
+
+		> img {
+			inline-size: 32vw;
+
+			@media screen and (width <= 1024px) {
+				inline-size: 50%;
+			}
+
+			aspect-ratio: 1;
+		}
+	}
+
+	> .discount {
+		background-color: rgb(255, 255, 255);
+		margin-inline: var(--margin-inline-large);
+box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+
+		transform: translate3d(0, -6.25rem, 0);
+
+		display: flex;
+		flex-direction: row;
+
+		@media screen and (width <= 1024px) {
+			flex-direction: column;
+			align-items: stretch;
+			row-gap: 2rem;
+			transform: none;
+			margin-inline: 0;
+			width: 100%;
+		}
+
+		> .discount-left-card,
+		> .discount-right-card {
+			flex: 1;
+			padding-inline: 4rem;
+			padding-block: 4.625rem;
+			display: flex;
+			flex-direction: column;
+			row-gap: 2rem;
+
+			@media screen and (width <= 1024px) {
+				padding-inline: 2rem;
+				padding-block: 3rem;
+				width: 100%;
+			}
+		}
+
+		> .discount-left-card {
+			> .hero {
+				display: flex;
+				flex-direction: row;
+				column-gap: 1.5rem;
+				align-items: center;
+
+				> img {
+					inline-size: 5.3125rem;
+				}
+
+				> .hero-info {
+					> h5 {
+						font-size: 1.25rem;
+						font-weight: bold;
+					}
+
+					> p {
+						font-size: 1.0625rem;
+					}
+				}
+			}
+
+			> h4 {
+				font-size: 2.5rem;
+				font-weight: 900;
+			}
+
+			> p {
+				font-size: 1.0625rem;
+				color: $color-dark-grey;
+			}
+
+			@media screen and (width <= 1024px) {
+				order: 2;
+			}
+		}
+
+		> .discount-right-card {
+			justify-content: center;
+			color: $color-white;
+
+			> h3 {
+				font-size: 2.5rem;
+				font-weight: 900;
+			}
+
+			background-image: url('../../assets/images/backgrounds/suitcases-main-banner.jpg');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+
+			@include bg-darkening;
+
+			@media screen and (width <= 1024px) {
+				order: 1;
+			}
+
+			@media screen and (width <= 1024px) {
+				button {
+					width: 100%;
+					max-width: 20rem;
+					align-self: center;
+				}
+			}
+		}
+	}
+
+	> .travel-suitcases {
+		padding-inline: var(--padding-inline-large);
+		margin-block-end: 7.5rem;
+
+		> .travel-suitcases-list {
+			@extend .responsive-list;
+
+			> .travel-suitcase-card {
+				transition-property: transform, box-shadow;
+				transition-duration: 0.5s;
+
+				&:hover {
+					transform: scale3d(1.2, 1.2, 1);
+					box-shadow: $shadow-sharp;
+				}
+
+				display: flex;
+				flex-direction: column;
+				justify-content: flex-end;
+				row-gap: 1rem;
+				inline-size: 18.5rem;
+				block-size: 37.5rem;
+
+				padding: 2.375rem;
+				font-size: 1.1875rem;
+				color: $color-white;
+
+				> h4 {
+					font-weight: bold;
+				}
+
+				> p {
+					line-height: 1.75rem;
+				}
+
+				background-size: cover;
+				background-position: center;
+				background-repeat: no-repeat;
+
+				@include bg-darkening;
+
+				&:nth-of-type(1) {
+					background-image: url('../../assets/images/suitcases/travel-1.jpg');
+				}
+
+				&:nth-of-type(2) {
+					background-image: url('../../assets/images/suitcases/travel-2.jpg');
+				}
+
+				&:nth-of-type(3) {
+					background-image: url('../../assets/images/suitcases/travel-3.jpg');
+				}
+
+				&:nth-of-type(4) {
+					background-image: url('../../assets/images/suitcases/travel-4.jpg');
+				}
+			}
+		}
+	}
+
+	> .selected-products {
+		padding-inline: var(--padding-inline-large);
+		margin-block-end: 7.5rem;
+	}
+
+	> .offer-month {
+		background-image: url('../../assets/images/backgrounds/offer.png');
+		background-position: center;
+		background-repeat: no-repeat;
+box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+		@include bg-darkening;
+height: 360px;
+		background-color: rgba(0, 0, 0, 0.5);
+		background-blend-mode: darken;
+		color: $color-white;
+		margin-inline: var(--margin-inline-large);
+		margin-block-end: 7.5rem;
+		display: flex;
+		flex-direction: row;
+
+
+		@media screen and (width <= 768px) {
+			align-items: center;
+			margin-inline: 0;
+			block-size: auto;
+		}
+
+		@media screen and (width <= 480px) {
+		flex-direction: column;
+	}
+
+		> .offer-month-left-card,
+		> .offer-month-right-card {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			row-gap: 2rem;
+			padding-inline: 4rem;
+			padding-block: 4.625rem;
+
+			@media screen and (width <= 768px) {
+				padding-inline: 2rem;
+				padding-block: 2.5rem;
+				width: 100%;
+			}
+		}
+
+		> .offer-month-left-card {
+			align-items: center;
+
+			> p {
+				&:first-child {
+					font-size: calc(32vw / 3);
+					font-weight: 900;
+
+					@media screen and (width <= 768px) {
+						font-size: 20vw;
+					}
+				}
+
+				&:last-child {
+					font-size: 1vw;
+
+					@media screen and (width <= 768px) {
+						font-size: 2vw;
+					}
+				}
+			}
+		}
+	}
+
+	> .new-products {
+		padding-inline: var(--padding-inline-large);
+		margin-block-end: 7.5rem;
+	}
+
+	> .testimonials {
+		margin-block-end: 7.5rem;
+	}
+
+	
+}
+

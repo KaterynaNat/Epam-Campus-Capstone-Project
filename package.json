@@ -1,16 +1,37 @@
 {
   "name": "project-template",
   "version": "1.0.0",
-  "description": "Capstone Project Template ",
+  "description": "Capstone Project Template",
   "repository": {
     "type": "git",
     "url": "https://autocode.git.epam.com/campus_javascript/capstone-project/project-template.git"
   },
   "license": "ISC",
-  "author": "",
+  "author": "Kateryna Naturkach",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
+    "dev": "concurrently \"sass src/scss/main.scss dist/css/main.css --watch\" \"vite\"",
+    "build": "sass src/scss/main.scss dist/css/main.css --style=compressed",
+
+    "lint:js": "eslint \"src/**/*.js\"",
+    "lint:css": "stylelint \"src/**/*.scss\"",
+    "lint": "npm run lint:js && npm run lint:css",
+
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "eslint": "^8.57.1",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^16.6.2",
+    "sass": "^1.94.1",
+    "stylelint": "^16.26.0",
+    "stylelint-config-standard": "^39.0.1",
+    "stylelint-config-standard-scss": "^16.0.0",
+    "stylelint-scss": "^6.12.1",
+    "vite": "^7.2.2"
   }
 }
+

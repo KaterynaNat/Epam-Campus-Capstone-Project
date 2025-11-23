@@ -1,0 +1,56 @@
+        <section class="page visually-hidden" id="login-modal">
+	<form class="login-form">
+		<button type="button" class="close-button">✖</button>
+		<label for="login-email">
+			<span>
+				Email address
+				<span class="asterisk-pink">*</span>
+			</span>
+			<input
+				type="email"
+				pattern="^[a-zA-Z0-9\._%\+\-]+@[a-zA-Z0-9\.\-]+\.[a-zA-Z]{2,6}$"
+				name="login-email"
+				id="login-email"
+				required
+			/>
+		</label>
+
+		<label for="login-password">
+			<span>
+				Password
+				<span class="asterisk-pink">*</span>
+			</span>
+			<input
+				type="password"
+				name="login-password"
+				id="login-password"
+				minlength="8"
+				title="Must be at least 8 characters long"
+				required
+			/>
+			<button class="toggle-visibility" type="button">
+	<svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+		<path d="M1 7C1 7 4 1 11 1C18 1 21 7 21 7C21 7 18 13 11 13C4 13 1 7 1 7Z" stroke="#7A7A7A" stroke-width="2"/>
+		<circle cx="11" cy="7" r="3" stroke="#7A7A7A" stroke-width="2"/>
+	</svg>
+</button>
+		</label>
+
+		<div class="amnesia">
+			<label for="remember-status">
+				<input type="checkbox" name="remember-status" id="remember-status" />
+				Remember me
+			</label>
+
+			<a href="">Forgot Your Password?</a>
+		</div>
+
+<button class="button-full-width login-submit" type="submit">LOG IN</button>
+
+
+		<p class="switch-auth">
+			Don’t have an account?
+			<button class="button-full-width" type="button" id="open-register-from-login">Create account</button>
+		</p>
+	</form>
+</section>

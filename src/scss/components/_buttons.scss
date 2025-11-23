@@ -1,0 +1,67 @@
+@use '../abstracts/variables' as *;
+
+.toggle-visibility {
+	inline-size: fit-content;
+	border-style: none;
+	background-color: inherit;
+}
+
+.button-base {
+	inline-size: fit-content;
+	block-size: fit-content;
+	white-space: nowrap;
+	border-style: none;
+	background-color: $color-pink;
+	color: $color-white;
+	font-weight: bold;
+}
+
+.button-large {
+	@extend .button-base;
+
+	padding-inline: 1.2188rem;
+	padding-block: 1.1875rem;
+
+	font-size: 1.125rem;
+
+}
+
+.button-full-width {
+	@extend .button-large;
+
+	inline-size: 100%;
+}
+
+.button-contoured {
+	inline-size: fit-content;
+	padding: 0.8438rem;
+	font-size: 0.6875rem;
+	font-weight: bold;
+	color: $color-black;
+	background-color: $color-white;
+	border-radius: 0.4rem;
+	border-color: $color-pink;
+	border-width: 0.125rem;
+	border-style: solid;
+
+	&:where(:hover, :focus) {
+		background-color: $color-pink;
+		color: $color-white;
+	}
+}
+
+.button-medium {
+	@extend .button-base;
+	padding-inline: 1.7188rem;
+	padding-block: 0.625rem;
+	font-size: 1.0625rem;
+}
+
+.close-button {
+	position: fixed;
+	top: 1rem;
+	right: 1rem;
+	font-size: 1.5rem;
+	border-style: none;
+	background-color: inherit;
+}

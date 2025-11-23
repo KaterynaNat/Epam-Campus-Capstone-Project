@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Contact Us – Best Shop</title>
+
+	<link rel="stylesheet" href="/src/scss/main.scss">
+</head>
+
+<body data-page="contact">
+
+	<header id="header-part"></header>
+
+	<main>
+        
+        <section class="page" id="contact">
+	<header class="contact-header">
+		<h2>Contact Us</h2>
+		<p>Duis vestibulum elit vel neque pharetra vulputate.</p>
+		<p>Duis rutrum non risus in imperdiet.</p>
+	</header>
+
+	<address>
+		<h3 class="visually-hidden">contact information</h3>
+		<ul class="contacts responsive-list">
+			<li class="contact-card">
+				<img
+					class="contact-icon"
+					src="./src/assets/images/icons/location.svg"
+					alt="location pin"
+				/>
+				<h4 class="contact-item-heading">Our Location</h4>
+				<div class="contact-item-data">
+					<p>1234 NW Bobcat Lane, St.</p>
+					<p>Robert, MO 65584-5678</p>
+				</div>
+			</li>
+
+			<li class="contact-card">
+				<img class="contact-icon" src="./src/assets/images/icons/time.svg" alt="clock icon" />
+				<h4 class="contact-item-heading">Operating Time</h4>
+				<div class="contact-item-data">
+					<p>Monday - Friday: 9am - 6pm</p>
+					<p>Weekends: 10:30am - 6pm</p>
+				</div>
+			</li>
+
+			<li class="contact-card">
+				<img class="contact-icon" src="./src/assets/images/icons/email.svg" alt="email icon" />
+				<h4 class="contact-item-heading">Our Email</h4>
+				<div class="contact-item-data">
+					<a href="mailto:best@shop.com">best@shop.com</a>
+					<a href="mailto:info@bestshop.com">info@bestshop.com</a>
+				</div>
+			</li>
+
+			<li class="contact-card">
+				<img class="contact-icon" src="./src/assets/images/icons/call.svg" alt="phone icon" />
+				<h4 class="contact-item-heading">Call Us</h4>
+				<div class="contact-item-data">
+					<a href="tel:2681428413">(268)142-8413</a>
+					<a href="tel:7602652917">(760)265-2917</a>
+				</div>
+			</li>
+		</ul>
+	</address>
+
+	<section class="feedback">
+		<div class="feedback-left"></div>
+		<div class="feedback-right">
+			<h3 class="feedback-heading">Your Feedback is Much Appreciated!</h3>
+			<p>We will contact you when you complete the following form!</p>
+			<form class="feedback-form" action="">
+				<label>
+					<span>
+						Your Name
+						<span class="asterisk-pink">*</span>
+					</span>
+					<input type="text" name="name" minlength="2" maxlength="99" required />
+				</label>
+
+				<label>
+					<span>
+						Your Email Address
+						<span class="asterisk-pink">*</span>
+					</span>
+					<input
+						type="email"
+						name="email"
+						pattern="^[a-zA-Z0-9\._%\+\-]+@[a-zA-Z0-9\.\-]+\.[a-zA-Z]{2,6}$"
+						required
+					/>
+				</label>
+
+				<label>
+					<span>
+						Topic
+						<span class="asterisk-pink">*</span>
+					</span>
+					<input type="text" name="topic" minlength="2" maxlength="99" required />
+				</label>
+
+				<label>
+					<span>
+						Your Message
+						<span class="asterisk-pink">*</span>
+					</span>
+					<textarea
+						name="message"
+						id="feedback-message"
+						rows="8"
+						minlength="5"
+						maxlength="999"
+						required
+					></textarea>
+				</label>
+
+				<button class="button-large" type="submit">SEND</button>
+			</form>
+		</div>
+	</section>
+</section>
+
+</main>
+
+	<footer id="footer-part"></footer>
+
+	<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

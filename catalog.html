@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Catalog – Best Shop</title>
+	<link rel="stylesheet" href="/src/scss/main.scss">
+</head>
+
+<body data-page="catalog">
+    <header id="header-part"></header>
+
+	<main>
+        
+        <section class="page" id="catalog">
+	<h2 class="visually-hidden">Catalog</h2>
+	<details class="product-filter-bar" aria-label="product filters" open>
+		<summary class="button-medium">Filter</summary>
+		<form class="filters-form">
+			<fieldset class="filters">
+				<label for="size-filter">
+					Size
+					<select name="size" id="size-filter">
+						<option value="all" selected>All</option>
+						<option value="S">S</option>
+						<option value="M">M</option>
+						<option value="L">L</option>
+						<option value="XL">XL</option>
+					</select>
+				</label>
+
+				<label for="color-filter">
+					Color
+					<select name="color" id="color-filter">
+						<option value="all" selected>All</option>
+						<option value="red">Red</option>
+						<option value="blue">Blue</option>
+						<option value="green">Green</option>
+						<option value="black">Black</option>
+						<option value="grey">Grey</option>
+						<option value="yellow">Yellow</option>
+						<option value="pink">Pink</option>
+					</select>
+				</label>
+
+				<label for="category-filter">
+					Category
+					<select name="category" id="category-filter">
+						<option value="all" selected>All</option>
+						<option value="carry-ons">Carry-ons</option>
+						<option value="suitcases">Suitcases</option>
+						<option value="luggage sets">Luggage sets</option>
+						<option value="kids' luggage">Kids' luggage</option>
+					</select>
+				</label>
+
+				<label class="sale-status-label" for="sale-status-filter">
+					Sales
+					<input type="checkbox" name="salesStatus" id="sale-status-filter" />
+				</label>
+			</fieldset>
+			<div class="filter-actions">
+				<button class="button-medium" type="reset">CLEAR FILTERS</button>
+			</div>
+		</form>
+	</details>
+
+	<div class="product-sort-bar">
+		<div class="pagination-status">
+			Showing <span id="pagination-start">X</span>-<span id="pagination-end">Y</span> Of
+			<span id="displayed-products-total-count">Z</span> Results
+		</div>
+
+		<select class="sort-selector" id="sort-selector" aria-label="Sorting options">
+			<option value="default" selected>Default Sorting</option>
+
+			<option value="price-asc" aria-label="sort by price, lowest to highest">Price Low - High</option>
+
+			<option value="price-dec" aria-label="sort by price, highest to lowest">Price High - Low</option>
+
+			<option value="popularity-asc" aria-label="sort by popularity, lowest to highest">
+				Popularity Low - High
+			</option>
+
+			<option value="popularity-dec" aria-label="sort by popularity, highest to lowest">
+				Popularity High - Low
+			</option>
+
+			<option value="rating-asc" aria-label="sort by rating, lowest to highest">Rating Low - High</option>
+
+			<option value="rating-dec" aria-label="sort by rating, highest to lowest">Rating High - Low</option>
+		</select>
+
+<div class="search-wrapper" style="position: relative; display: inline-block;">
+	<input 
+		type="text" 
+		name="searchPrefix" 
+		id="search-models" 
+		placeholder="Search Models"
+	>
+	<button 
+		type="button" 
+		id="search-btn" 
+		class="search-btn"
+		style="
+			position: absolute;
+			right: 10px;
+			top: 50%;
+			transform: translateY(-50%);
+			border: none;
+			background: transparent;
+			cursor: pointer;
+		"
+	>🔍︎</button>
+</div>
+	</div>
+
+	<main class="catalog-main">
+		<ul class="responsive-list"></ul>
+		<aside class="top-best-sets">
+			<h3 class="top-best-sets-heading">Top Best Sets</h3>
+			<ul class="best-sets-list">
+				<li class="best-set">
+					<img
+						class="best-set-icon"
+						src="./src/assets/images/suitcases/red-set.png"
+						alt="red suitcases set"
+					/>
+					<div class="best-set-info">
+						<span class="best-set-text">
+							Primis in faucibus aenean laoreet rhoncus ipsum eget.
+						</span>
+						<span class="star-rating" aria-label="Rating: 4 out of 5 stars">★★★★☆</span>
+						<span class="best-set-price">$1000</span>
+					</div>
+				</li>
+
+				<li class="best-set">
+					<img
+						class="best-set-icon"
+						src="./src/assets/images/suitcases/black-set.png"
+						alt="black suitcases set"
+					/>
+					<div class="best-set-info">
+						<span class="best-set-text">
+							Vestibulum in elementum erat Interdum et malesuada fames.
+						</span>
+						<span class="star-rating" aria-label="Rating: 4 out of 5 stars">★★★★☆</span>
+						<span class="best-set-price">$1200</span>
+					</div>
+				</li>
+
+				<li class="best-set">
+					<img
+						class="best-set-icon"
+						src="./src/assets/images/suitcases/blue-set.png"
+						alt="blue suitcases set"
+					/>
+					<div class="best-set-info">
+						<span class="best-set-text">
+							Laoreet rhoncus ipsum eget tempus raesent convallis.
+						</span>
+						<span class="star-rating" aria-label="Rating: 5 out of 5 stars">★★★★★</span>
+						<span class="best-set-price">$2100</span>
+					</div>
+				</li>
+
+				<li class="best-set">
+					<img
+						class="best-set-icon"
+						src="./src/assets/images/suitcases/yellow-set.png"
+						alt="yellow suitcases set"
+					/>
+					<div class="best-set-info">
+						<span class="best-set-text">
+							Interdum et malesuada fames ante ipsum primis in faucibus.
+						</span>
+						<span class="star-rating" aria-label="Rating: 5 out of 5 stars">★★★★★</span>
+						<span class="best-set-price">$1500</span>
+					</div>
+				</li>
+
+				<li class="best-set">
+					<img
+						class="best-set-icon"
+						src="./src/assets/images/suitcases/green-set.png"
+						alt="green suitcases set"
+					/>
+					<div class="best-set-info">
+						<span class="best-set-text">
+							Rhoncus ipsum eget tempus Praesent convallis fermentum.
+						</span>
+						<span class="star-rating" aria-label="Rating: 3 out of 5 stars">★★★☆☆</span>
+						<span class="best-set-price">$1100</span>
+					</div>
+				</li>
+			</ul>
+		</aside>
+	</main>
+
+	<nav class="pagination-control" aria-label="pagination navigation">
+		<button class="prev-page-btn button-contoured" type="button">◀ PREV</button>
+		<ul class="pages-indexes-list"></ul>
+		<button class="next-page-btn button-contoured" type="button">NEXT ▶</button>
+	</nav>
+</section>
+</main>
+
+	<footer id="footer-part"></footer>
+
+	<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
